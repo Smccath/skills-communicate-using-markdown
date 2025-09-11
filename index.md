@@ -13,3 +13,10 @@ Regular Text
 Regular Text
 
 ![Cute but slightly sad puppy, with one ear flopped over](https://www.pawlovetreats.com/cdn/shop/articles/pembroke-welsh-corgi-puppy_1000x.jpg?v=1628638716)
+
+### Here's a code block:
+
+```python
+print("hello, universe!")
+```
+
